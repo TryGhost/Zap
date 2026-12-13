@@ -41,7 +41,7 @@
     "contributors": "https://github.com/TryGhost/zap/graphs/contributors",
     "devDependencies": {
         "bestzip": "4.0.5",
-        "gscan": "6.7.0"
+        "gscan": "6.8.0"
     },
     "config": {
         "posts_per_page": 15,
