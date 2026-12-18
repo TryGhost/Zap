@@ -5,4 +5,4 @@ allowBuilds:
 overrides:
   "minimatch@>=7 <11.0.1": 11.0.12
   # bestzip still requests glob 13, which cannot safely cancel traversal.
-  "bestzip>glob": 14.0.6
+  "bestzip>glob": 15.0.5
